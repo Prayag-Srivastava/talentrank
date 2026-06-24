@@ -1,0 +1,1 @@
+"""TalentRank AI - Intelligent Candidate Ranking System"""

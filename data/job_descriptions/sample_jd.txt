@@ -1,0 +1,37 @@
+Senior Backend Engineer - Python
+
+About Us:
+We're a fast-growing fintech startup building payment infrastructure 
+that processes millions of transactions daily.
+
+About the Role:
+We're looking for a senior backend engineer to design and build the 
+core services that power our platform. You'll work on high-throughput 
+APIs, data pipelines, and cloud infrastructure.
+
+Requirements:
+- 5+ years of Python development experience
+- Strong experience with Django or FastAPI
+- PostgreSQL and Redis
+- AWS services (EC2, S3, Lambda, SQS)
+- Docker and CI/CD pipelines
+- Strong system design fundamentals
+
+Nice to Have:
+- Kubernetes experience
+- Message queues (RabbitMQ, Kafka)
+- Machine learning basics
+- Open source contributions
+- Fintech domain knowledge
+
+What You'll Do:
+- Design and build scalable backend services
+- Mentor junior developers
+- Lead architecture decisions
+- Code reviews and best practices
+- Work cross-functionally with product and design
+
+Team & Culture:
+- Remote-first with quarterly offsites in SF
+- Team of 12 engineers
+- Fast-paced, ownership-driven culture

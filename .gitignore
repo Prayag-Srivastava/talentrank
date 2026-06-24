@@ -1,0 +1,51 @@
+
+---
+
+## Also Create `.gitignore` (Same as Before)
+
+Create `.gitignore` in project root:
+
+```gitignore
+# Environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ChromaDB storage (regenerated)
+chroma_db/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated data (teammate regenerates locally)
+data/candidates.csv
+data/job_descriptions/challenge_jd.txt
+
+# Keep output folder structure but not files
+data/output/*.csv
+data/output/*.png
+
+# Challenge dataset (too large for git)
+*.jsonl
+
+# HuggingFace cache
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/

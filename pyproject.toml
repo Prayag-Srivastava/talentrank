@@ -1,0 +1,19 @@
+[project]
+name = "talentrank"
+version = "0.1.0"
+description = "AI-powered candidate ranking system"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-google-genai>=2.0.0",
+    "langchain-community>=0.3.0",
+    "langchain-chroma>=0.2.0",
+    "langchain-huggingface>=0.1.0",
+    "langgraph>=0.2.0",
+    "tavily-python>=0.5.0",
+    "chromadb>=0.5.0",
+    "pandas>=2.0.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "rich>=13.0.0",
+]

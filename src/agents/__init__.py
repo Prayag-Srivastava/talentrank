@@ -1,0 +1,1 @@
+"""Individual agents for TalentRank AI."""
