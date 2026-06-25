@@ -1,8 +1,3 @@
-# TalentRank AI — Updated README
-
-Here's the cleaned-up, updated README that includes everything we've fixed and learned. Save this as `README.md` in your project root:
-
-```markdown
 # TalentRank AI 🎯
 
 AI-powered candidate ranking system that reads a job description, understands what the role truly needs, and ranks candidates by genuine fit — not keyword matching.
